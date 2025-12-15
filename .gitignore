@@ -1,0 +1,38 @@
+ # WordPress core исключения
+wp-admin/
+wp-includes/
+wp-content/
+wp-config.php
+
+# Файлы конфигурации сервера
+.htaccess
+
+# Логи и временные файлы
+*.log
+*.sql
+*.sql.gz
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Файлы окружения
+.env
+*.env
+
+# Файлы пакетов
+node_modules/
+vendor/
+
+# Backup файлы
+*.backup
+*.bak
+
+# Файлы загрузок
+wp-content/uploads/
